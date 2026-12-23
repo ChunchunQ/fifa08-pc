@@ -24,6 +24,13 @@ Be a Pro, tournaments, Challenge Mode, the Lounge and the arena.
 - PlayStation buttons or your keyboard keys in the game's own menus.
 - The first start prepares everything for your graphics card behind a progress screen, so the matches do not stop for it.
 
+In a match, straight from the game at 1080p:
+
+| | |
+|---|---|
+| ![In a match](docs/img/play_1.jpg) | ![In a match](docs/img/play_2.jpg) |
+| ![In a match](docs/img/play_3.jpg) | ![In a match](docs/img/play_4.jpg) |
+
 DLSS 5 off and on, the same frame:
 
 ![DLSS 5 off and on](docs/img/dlss5_1.jpg)
