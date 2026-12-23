@@ -1,0 +1,26 @@
+# Codegen overrides for FIFA 08 (EU disc, Title ID 4541081F, entry 0x8241ADE8). Entries only with the reason.
+[functions]
+
+# Cutscenes ask for present interval 2 (30 fps): after "li r4, 2" in sub_8260DD90 (Euro 2008 0x825C16F4).
+[[midasm_hook]]
+name = "FifaPresentIntervalHook"
+address = 0x8260DEE4
+registers = ["r4"]
+
+# 40 fps limit in scenes: after "li r4, 40" in sub_8227EA48 (Euro 2008 0x8227DD24).
+[[midasm_hook]]
+name = "FifaCutsceneLimitHook"
+address = 0x8227EACC
+registers = ["r4"]
+
+# Diagnostics: the fixed-step ticker wait sub_82277318, after "mflr r12".
+[[midasm_hook]]
+name = "FifaTickerTraceHook"
+address = 0x8227731C
+registers = ["r3", "r12"]
+
+# Goal nets: the "disabled" byte at its compare in sub_826223E8 (Euro 2008 0x825D6FE8).
+[[midasm_hook]]
+name = "FifaGoalNetsHook"
+address = 0x82622460
+registers = ["r11"]

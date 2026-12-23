@@ -1,0 +1,19 @@
+# FIFA 08 (Xbox 360, Europe, English, Title ID 4541081F) -> PC, ReXGlue static recompilation.
+# Same format as UCL 06-07's manifest (shared SDK). Codegen: codegen.bat (rexglue.exe from .\sdk).
+
+# Register options (DEBUG_KIT.md 8), the safe subset (as F1 2010): no hook of ours reads these registers.
+ctr_as_local = true
+xer_as_local = true
+cr_as_local = true
+reserved_as_local = true
+skip_msr = true
+
+[project]
+name = "fifa08"
+sdk_version = "0.10.0"
+game_root = "assets"
+
+[entrypoint]
+file_path = "assets/default.xex"
+out_directory_path = "generated/default"
+includes = ["config/functions.toml", "config/gap_funcs.toml", "config/rexcrt.toml", "config/fifa08_overrides.toml"]
