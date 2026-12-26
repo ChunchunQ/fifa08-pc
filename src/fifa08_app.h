@@ -12,6 +12,7 @@
 #include <rex/ui/windowed_app_context.h>
 #include <imgui.h>  // F1 panel fonts (OnConfigureFonts)
 
+void Fifa08FixDiscPointers(rex::Runtime* rt);  // fifa08_discptr.cpp
 #include "offline/offline_setup.h"  // paths, settings
 
 #include <atomic>
@@ -100,6 +101,8 @@ class Fifa08App : public rex::ReXApp {
     return drawer;
   }
 #endif
+
+  void OnPostLoadXexImage() override { Fifa08FixDiscPointers(runtime()); }
 
   void OnShutdown() override {
 #if defined(_WIN32)

@@ -10,7 +10,7 @@ FIFA 08, the Xbox 360 game, running natively on Windows. The game's own code is 
 **[Download the ready build and see how to play](https://nobkonline.com/fifa08/how-to-play/)** (Windows 10 / 11).
 The same file is under [Releases](https://github.com/ChunchunQ/fifa08-pc/releases).
 
-**You need your own FIFA 08 disc for Xbox 360** (Europe) and a legal copy made from it. This project contains no game files. Please do
+**You need your own FIFA 08 disc for Xbox 360** (Europe; tested: English, French / German / Italian, Spanish / Dutch / Swedish) and a legal copy made from it. This project contains no game files. Please do
 not ask for them here.
 
 The ready build also has online play through [NOBK Online](https://nobkonline.com/fifa08/), the settings panel (F1), Turkish menus and
