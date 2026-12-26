@@ -22,6 +22,8 @@ set(FIFA08_SOURCES
     src/main.cpp
     src/fifa08_graphics_defaults.cpp
     src/fifa08_fps.cpp
+    src/fifa08_sndqueue.cpp
+    src/fifa08_footsteps.cpp
     src/fifa08_usbcam.cpp
     # XMA decoder with Xenia Canary's state machine (menu sounds were distorted): fifa07-recomp, BSD (Xenia / ReXGlue)
     src/xma_fix/factory.cpp
